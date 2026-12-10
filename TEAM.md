@@ -13,7 +13,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 | 1 | nguyenhung1901 | | | TV1: Ba tuyến quản trị AI (chu trình 1), sổ đăng ký AI Capstone cho 11 hệ thống, kiểm toán sổ đăng ký so với production câu 4 (phần B), chuẩn bị dữ liệu câu 5 |
 | 2 | ZuyNoNguyen | | | TV2: Ba sử dụng bị cấm (chu trình 2), tiếp nhận T1–T4 và ghi chép Lab 9 (Lab 9 phần A), kiểm toán hàng chờ câu 2 (phần B) |
 | 3 | buiquyanh9-ai | | | TV3: Ủy ban quyết định DriverFast v2 (chu trình 3), đánh giá tác động BonusFit (Lab 9 phần A), kiểm toán câu 3 (phần B), đánh giá tác động Capstone |
-| 4 | Danh112 | Nguyễn Duy Anh |2A202603796 | TV4: Chính sách AI (9 mục, Capstone), mục Bộ máy quản trị AI trong Charter, kiểm toán đồng thuận câu 1 (phần B), ghép tờ trả lời kiểm toán tra-loi.md |
+| 4 | Danh1126 | Nguyễn Duy Anh |2A202603796 | TV4: Chính sách AI (9 mục, Capstone), mục Bộ máy quản trị AI trong Charter, kiểm toán đồng thuận câu 1 (phần B), ghép tờ trả lời kiểm toán tra-loi.md |
 ## Vai trong ba chu trình và Lab 9
 
 Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdown), **Người đọc** (đọc to phiếu, hồ sơ, đối chiếu quy tắc phân cấp, giữ giờ), **Người chạy** (chạy script, ghi kết quả vào `ngay-09/lab-9.md`).
