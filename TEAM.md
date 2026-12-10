@@ -22,7 +22,7 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 |---|---|---|---|
 | Chu trình 1 · Ba tuyến | nguyenhung1901 | ZuyNoNguyen | |
 | Chu trình 2 · Chính sách và tiếp nhận | ZuyNoNguyen | Danh1126 | |
-| Chu trình 3 · Ủy ban quyết định | | | nguyenhung1901 |
+| Chu trình 3 · Ủy ban quyết định | | Danh1126 | nguyenhung1901 |
 | Lab 9 | ZuyNoNguyen | nguyenhung1901 | Danh112 |
 
 ## INDIVIDUAL
