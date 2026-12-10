@@ -13,7 +13,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 | 1 | | | | |
 | 2 | ZuyNoNguyen | | | TV2: Ba sử dụng bị cấm (chu trình 2), tiếp nhận T1–T4 và ghi chép Lab 9 (Lab 9 phần A), kiểm toán hàng chờ câu 2 (phần B) |
 | 3 | buiquyanh9-ai | | | TV3: Ủy ban quyết định DriverFast v2 (chu trình 3), đánh giá tác động BonusFit (Lab 9 phần A), kiểm toán câu 3 (phần B), đánh giá tác động Capstone |
-
+| 4 | Danh1126 | Nguyễn Duy Anh | 2A202603796 | Phân công | TV4: Chính sách AI (9 mục, Capstone), mục Bộ máy quản trị AI trong Charter, kiểm toán đồng thuận câu 1 (phần B), ghép tờ trả lời kiểm toán tra-loi.md |
 ## Vai trong ba chu trình và Lab 9
 
 Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdown), **Người đọc** (đọc to phiếu, hồ sơ, đối chiếu quy tắc phân cấp, giữ giờ), **Người chạy** (chạy script, ghi kết quả vào `ngay-09/lab-9.md`).
@@ -21,9 +21,9 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
 | Chu trình 1 · Ba tuyến | nguyenhung1901 | ZuyNoNguyen | |
-| Chu trình 2 · Chính sách và tiếp nhận | ZuyNoNguyen | | |
+| Chu trình 2 · Chính sách và tiếp nhận | ZuyNoNguyen | Danh1126 | |
 | Chu trình 3 · Ủy ban quyết định | | | nguyenhung1901 |
-| Lab 9 | ZuyNoNguyen | nguyenhung1901 | |
+| Lab 9 | ZuyNoNguyen | nguyenhung1901 | Danh112 |
 
 ## INDIVIDUAL
 
@@ -43,3 +43,9 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm: Viết 3 sử dụng bị cấm cụ thể trong `ngay-09/cam-su-dung.md`; tiếp nhận và phân cấp 4 đề xuất T1–T4 trong `ngay-09/tiep-nhan.csv` để sinh `ket-qua/so-dang-ky-lab.md`; hoàn thành ghi chép `ngay-09/lab-9.md` và chạy mô phỏng hàng chờ câu 2 bằng `scripts/kt2_hang_doi.py` để bàn giao số liệu cho TV4.
 - Điều học được: Chính sách cấm chỉ kiểm được khi gắn với dữ liệu, quyết định hoặc hệ thống cụ thể; mô hình phê duyệt “một cửa” qua Ủy ban sẽ bị nghẽn cổ chai (96,67% quá SLA, tồn 48 hồ sơ cuối năm) dù tăng sức chứa phiên, nên cần phân tầng thẩm quyền để Ủy ban tập trung vào các hệ thống rủi ro cao (`CAP_3`).
+
+### @Danh1126
+
+- Việc đã làm: Soạn bản thảo chính sách AI 9 mục (`capstone/khung-ai/chinh-sach-ai.md`), dựng nội dung mục "Bộ máy quản trị AI" cho `capstone/van-hanh/charter-v0.md`, chạy `kt1_dong_thuan.py` và điền bản nháp `ngay-09/lab-9-kiem-toan/tra-loi.md` (câu 1–5).
+
+- Điều học được: Đồng thuận phân cấp giữa các nhóm mới ở mức vừa phải (Fleiss κ = 0.49) do dễ nhầm giữa các cấp/quy tắc; mô hình một cửa dễ nghẽn hàng chờ (quá SLA 96.67%) vì chu kỳ họp cố định; kiểm định độc lập chỉ thực chất khi tách bạch vai trò, có quyền lực buộc thay đổi và sổ đăng ký bám sát thực tế vận hành thay vì chạy hình thức (governance theatre).
